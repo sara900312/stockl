@@ -1,0 +1,25 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+*.log
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# SQLite (no longer used)
+*.db
+*.sqlite
+*.sqlite3
+
+# SQL Server related
+*.mdf
+*.ldf
+*.ndf
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
